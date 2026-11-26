@@ -1,0 +1,2 @@
+# buildi
+build buddy
